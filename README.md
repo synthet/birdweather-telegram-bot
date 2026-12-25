@@ -1,4 +1,6 @@
-# birdweather-telegram-bot
+<img src="assets/icon-256.png" width="96" height="96" alt="BirdWeather Bot icon">
+
+# BirdWeather Bot
 
 Telegram bot for monitoring BirdWeather stations and detections, with optional eBird enrichment and an MCP read API.
 
